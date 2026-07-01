@@ -55,7 +55,7 @@ Find the common threads. Use [OUTPUT_TEMPLATE.md](OUTPUT_TEMPLATE.md) as the str
 7. **Interview questions** — for each must-have and red flag, craft 1-3 specific questions the user can ask in interviews to detect presence/absence. Anchor each question to the underlying concern.
 8. **Red flags** — name the patterns and the early-warning signs (org chart shapes, recruiter behaviors, language tells in job descriptions).
 
-Write the synthesis to `~/knowledge-base/career-fit-<YYYY-MM-DD>.md` (create the dir if needed) so the user has a durable artifact. Then summarize the top 5 takeaways in the chat.
+Write the synthesis to `career-fit-<YYYY-MM-DD>.md` in a knowledge/output directory (configurable; create the dir if needed) so the user has a durable artifact. Then summarize the top 5 takeaways in the chat.
 
 ## Interview tone
 
@@ -74,10 +74,10 @@ This is a long conversation. Expect:
 - Phase 2: similar
 - Phase 3: 1-2 rounds of refinement
 
-Offer the user breaks. Suggest they can resume in another session — if so, write current state to `~/knowledge-base/career-fit-WIP.md` and re-load it on resume.
+Offer the user breaks. Suggest they can resume in another session — if so, write current state to `career-fit-WIP.md` in your knowledge/output directory and re-load it on resume.
 
 If the user wants a faster version, offer the **express** path: skip period-by-period, ask "what 3 things have you loved across all your jobs?" and "what 3 things have driven you to leave?" Run 5 Whys on each. Trade depth for speed.
 
 ## Output artifact
 
-The final synthesis lives in `~/knowledge-base/career-fit-<YYYY-MM-DD>.md` using the structure in [OUTPUT_TEMPLATE.md](OUTPUT_TEMPLATE.md). Encourage the user to revisit and edit it — it's a living document, not a one-shot result.
+The final synthesis lives in `career-fit-<YYYY-MM-DD>.md` in your knowledge/output directory, using the structure in [OUTPUT_TEMPLATE.md](OUTPUT_TEMPLATE.md). Encourage the user to revisit and edit it — it's a living document, not a one-shot result.
